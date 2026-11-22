@@ -46,3 +46,12 @@
   border-radius: 8px;
   font-size: inherit;
 }
+
+.currentpage{
+  background-color: indianred;
+}
+
+::backdrop{
+  background-color: indianred;
+  opacity: 0.75;
+}
